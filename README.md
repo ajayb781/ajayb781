@@ -1,4 +1,4 @@
-# Hi there, I’m Ajay Bhatia 👋
+# Hi, I’m Ajay 
 
 I’m a second-year B.Tech student in Electronics & Telecommunication Engineering at VJTI, with a minor in Artificial Intelligence & Machine Learning. I build software in Python and digital hardware in Verilog, with hands-on work in backend APIs, databases, RTL simulation, and embedded systems.
 
