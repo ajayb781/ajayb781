@@ -13,27 +13,27 @@ I’m a second-year B.Tech student in Electronics & Telecommunication Engineerin
 
 **Programming & CS**
 
-![Python](assets/badges/python.png) ![C++](assets/badges/c.png) ![SQL](assets/badges/sql.png) ![Data structures & algorithms](assets/badges/data-structures-algorithms.png)
+<img src="assets/badges/python.png" alt="Python" height="26"> <img src="assets/badges/c.png" alt="C++" height="26"> <img src="assets/badges/sql.png" alt="SQL" height="26"> <img src="assets/badges/data-structures-algorithms.png" alt="Data structures &amp; algorithms" height="26">
 
 **Web & databases**
 
-![FastAPI](assets/badges/fastapi.png) ![REST APIs](assets/badges/rest-apis.png) ![PostgreSQL](assets/badges/postgresql.png) ![MongoDB](assets/badges/mongodb.png) ![Redis](assets/badges/redis.png) ![Celery](assets/badges/celery.png) ![React](assets/badges/react.png)
+<img src="assets/badges/fastapi.png" alt="FastAPI" height="26"> <img src="assets/badges/rest-apis.png" alt="REST APIs" height="26"> <img src="assets/badges/postgresql.png" alt="PostgreSQL" height="26"> <img src="assets/badges/mongodb.png" alt="MongoDB" height="26"> <img src="assets/badges/redis.png" alt="Redis" height="26"> <img src="assets/badges/celery.png" alt="Celery" height="26"> <img src="assets/badges/react.png" alt="React" height="26">
 
 ### Electronics
 
 **HDL & Embedded**
 
-![Verilog](assets/badges/verilog.png) ![RTL design](assets/badges/rtl-design.png) ![FSM fundamentals](assets/badges/fsm-fundamentals.png) ![Arduino C/C++](assets/badges/arduino-c-c.png) ![Arduino Uno](assets/badges/arduino-uno.png) ![ESP32](assets/badges/esp32.png)
+<img src="assets/badges/verilog.png" alt="Verilog" height="26"> <img src="assets/badges/rtl-design.png" alt="RTL design" height="26"> <img src="assets/badges/fsm-fundamentals.png" alt="FSM fundamentals" height="26"> <img src="assets/badges/arduino-c-c.png" alt="Arduino C/C++" height="26"> <img src="assets/badges/arduino-uno.png" alt="Arduino Uno" height="26"> <img src="assets/badges/esp32.png" alt="ESP32" height="26">
 
 **EDA & simulation**
 
-![LTspice](assets/badges/ltspice.png) ![GTKWave](assets/badges/gtkwave.png) ![Icarus Verilog](assets/badges/icarus-verilog.png) ![Logisim Evolution](assets/badges/logisim-evolution.png) ![Tinkercad](assets/badges/tinkercad.png)
+<img src="assets/badges/ltspice.png" alt="LTspice" height="26"> <img src="assets/badges/gtkwave.png" alt="GTKWave" height="26"> <img src="assets/badges/icarus-verilog.png" alt="Icarus Verilog" height="26"> <img src="assets/badges/logisim-evolution.png" alt="Logisim Evolution" height="26"> <img src="assets/badges/tinkercad.png" alt="Tinkercad" height="26">
 
 ### Developer tools
 
 **Workflow**
 
-![Git](assets/badges/git.png) ![GitHub](assets/badges/github.png) ![Docker](assets/badges/docker.png) ![Linux](assets/badges/linux.png) ![PowerShell](assets/badges/powershell.png) ![VS Code](assets/badges/vs-code.png) ![pgAdmin](assets/badges/pgadmin.png)
+<img src="assets/badges/git.png" alt="Git" height="26"> <img src="assets/badges/github.png" alt="GitHub" height="26"> <img src="assets/badges/docker.png" alt="Docker" height="26"> <img src="assets/badges/linux.png" alt="Linux" height="26"> <img src="assets/badges/powershell.png" alt="PowerShell" height="26"> <img src="assets/badges/vs-code.png" alt="VS Code" height="26"> <img src="assets/badges/pgadmin.png" alt="pgAdmin" height="26">
 
 ## Connect with me
 
